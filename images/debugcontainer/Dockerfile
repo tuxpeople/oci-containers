@@ -3,7 +3,7 @@
 # Thanks to https://github.com/dbamaster/mssql-tools-alpine and
 # https://github.com/ssro/dnsperf
 
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS downloader
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS downloader
 
 ARG TARGETOS
 ARG TARGETARCH
@@ -51,7 +51,7 @@ RUN mkdir -p /out && \
     echo "${ORAS_VERSION}" > /out/oras-version
 
 # azure-cli in a venv; build dependencies (Rust, headers) stay in this stage
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS python-builder
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS python-builder
 
 # hadolint ignore=DL3018
 RUN apk add --no-cache python3 musl-dev python3-dev libffi-dev openssl-dev cargo make gcc
@@ -62,7 +62,7 @@ RUN python3 -m venv /opt/venv && \
     /opt/venv/bin/pip install --no-cache-dir --upgrade pip && \
     /opt/venv/bin/pip install --no-cache-dir --requirement /tmp/requirements.txt
 
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 # OCI Labels
 LABEL org.opencontainers.image.title="debugcontainer"
