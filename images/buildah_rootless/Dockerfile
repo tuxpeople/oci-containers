@@ -2,7 +2,7 @@
 # From: https://github.com/containers/buildah/blob/main/docs/tutorials/05-openshift-rootless-build.md
 
 # The tag is the image version (get-version.sh reads it), Renovate updates it
-FROM quay.io/buildah/stable:v1.46.1@sha256:b4233607ac1fc8c8c2d4eafec0fa89ccd688e93f4009aa3a0e0b4da9047b58a1
+FROM quay.io/buildah/stable:v1.46.1@sha256:34567e6143210b46f0aabbcbd06236a9b15a7d5098ffa9698f9cc2eb33deeaeb
 
 # OCI Labels
 LABEL org.opencontainers.image.title="buildah_rootless"
