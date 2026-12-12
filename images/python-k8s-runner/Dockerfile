@@ -6,7 +6,7 @@
 # DL3007: Chainguard only publishes `latest` tags for free. The digest is
 # pinned, so Renovate proposes base image updates as PRs that have to pass CI.
 # hadolint ignore=DL3007
-FROM cgr.dev/chainguard/python:latest-dev@sha256:31e048dfefad236c903030b3027879d53e8ebd8eea07fd0cf8dd259c680cf8bc AS build
+FROM cgr.dev/chainguard/python:latest-dev@sha256:f9787fd8b83bff1c880282e2b9f6cb218dc1125492dd16b000e161e7fa7371a1 AS build
 
 COPY requirements.txt /tmp/requirements.txt
 RUN python -m venv /home/nonroot/venv && \
