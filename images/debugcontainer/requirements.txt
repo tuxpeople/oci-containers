@@ -1,1 +1,1 @@
-azure-cli==2.94.0
+azure-cli==2.94.1
