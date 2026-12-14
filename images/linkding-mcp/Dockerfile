@@ -6,6 +6,7 @@ ARG VERSION
 
 RUN apk add --no-cache git
 WORKDIR /app
+SHELL ["/bin/ash", "-o", "pipefail", "-c"]
 RUN set -eu; \
     revision="${VERSION#git-}"; \
     test "${VERSION}" = "git-${revision}"; \
