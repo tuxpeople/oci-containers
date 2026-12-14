@@ -1,0 +1,24 @@
+---
+file:
+  /app/dist/index.js:
+    exists: true
+    filetype: file
+  /app/LICENSE:
+    exists: true
+command:
+  id -u:
+    exit-status: 0
+    stdout:
+      - "1000"
+  node --version:
+    exit-status: 0
+    stdout:
+      - "/^v22\\./"
+port:
+  tcp:3000:
+    listening: true
+http:
+  http://127.0.0.1:3000/health:
+    status: 200
+    body:
+      - "ok"
