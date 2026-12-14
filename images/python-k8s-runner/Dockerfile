@@ -17,7 +17,7 @@ RUN python -m venv /home/nonroot/venv && \
 
 # Copy the virtualenv into the minimal distroless Chainguard Python runtime
 # hadolint ignore=DL3007
-FROM cgr.dev/chainguard/python:latest@sha256:d6c32247381f39d69ee601d04edf8691c6cf53263623885eeb536311b8c92c2d
+FROM cgr.dev/chainguard/python:latest@sha256:e2b394f10b8db6a3c7952c75d9aea097e8137db4c3fe21441e5c51ac015db02c
 
 # OCI Labels
 LABEL org.opencontainers.image.title="python-k8s-runner"
