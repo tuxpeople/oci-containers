@@ -50,5 +50,5 @@ GOSS_FILE=goss.yaml dgoss run linkding-mcp:test
 ```
 
 Beim Build laufen die Upstream-Tests ohne Linkding-Zugang; Goss prüft zusätzlich
-den HTTP-Prozess, den Port und den Non-root-User. Für einen vollständigen
+den HTTP-Endpunkt auf Port 3000 und den Non-root-User unabhängig vom Socket-Typ. Für einen vollständigen
 Integrationstest wird eine separate Linkding-Instanz benötigt.

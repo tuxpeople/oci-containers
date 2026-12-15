@@ -14,9 +14,7 @@ command:
     exit-status: 0
     stdout:
       - "/^v22\\./"
-port:
-  tcp:3000:
-    listening: true
+# Node may use a dual-stack IPv6 socket; the HTTP probe also proves reachability.
 http:
   http://127.0.0.1:3000/health:
     status: 200
