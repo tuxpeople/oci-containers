@@ -4,7 +4,7 @@
 # mcp/proxmox only has `latest`), so this one is pinned via requirements.txt.
 
 # Build stage: virtualenv with the pinned package
-FROM python:3.13-slim-bookworm AS build
+FROM python:3.15-slim-bookworm AS build
 
 COPY requirements.txt /tmp/requirements.txt
 RUN python -m venv /opt/venv && \
@@ -14,7 +14,7 @@ RUN python -m venv /opt/venv && \
     /opt/venv/bin/pip uninstall --yes pip wheel
 
 # Runtime stage
-FROM python:3.13-slim-bookworm
+FROM python:3.15-slim-bookworm
 
 LABEL org.opencontainers.image.title="proxmox-mcp"
 LABEL org.opencontainers.image.description="MCP server for Proxmox VE (proxmox-mcp-server from PyPI), stdio"
