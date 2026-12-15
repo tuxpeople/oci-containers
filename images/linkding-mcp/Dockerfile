@@ -1,6 +1,6 @@
 # Linkding MCP server - https://github.com/si-essence/linkding-mcp
 # VERSION comes from get-version.sh (git-<full upstream commit>).
-FROM docker.io/library/node:22-alpine AS build
+FROM docker.io/library/node:26-alpine AS build
 
 ARG VERSION
 
@@ -20,7 +20,7 @@ RUN set -eu; \
     npm run ci; \
     npm prune --omit=dev
 
-FROM docker.io/library/node:22-alpine
+FROM docker.io/library/node:26-alpine
 
 LABEL org.opencontainers.image.title="linkding-mcp"
 LABEL org.opencontainers.image.description="Read-only by default MCP server for Linkding bookmarks"
