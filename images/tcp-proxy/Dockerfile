@@ -1,7 +1,7 @@
 # tcp-proxy - relay TCP connections to another host and port with socat
 # Based on https://github.com/hpello/tcp-proxy-docker
 
-FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 # OCI Labels
 LABEL org.opencontainers.image.title="tcp-proxy"
