@@ -1,4 +1,4 @@
-virtualenv==21.17.3
+virtualenv==21.18.1
 pywinrm[kerberos]
 pywinrm==0.5.0
 ansible==15.1.0
