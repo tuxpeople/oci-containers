@@ -7,7 +7,7 @@ ARG TARGETOS
 ARG TARGETARCH
 
 # renovate: datasource=github-releases depName=cli/cli
-ARG GH_VERSION=v2.107.0
+ARG GH_VERSION=v2.108.0
 
 RUN apk add --no-cache curl
 
